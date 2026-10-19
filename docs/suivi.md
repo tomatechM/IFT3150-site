@@ -74,3 +74,24 @@ title: Suivi du projet
     -  Plus précisemment, au lieu de regrouper les problèmes observés et en recommander des corrections :
         - Développer une généralisation des problèmes qui se répètent à plusieurs reprises partout dans le code. Cela permettra de déterminer les points faibles et les mauvaises pratiques à prendre en compte lors de l'utilisation d'un agent IA
         - Ensuite, de ces généralisations, déterminer des solutions applicables pour chaque cas.
+
+
+## Semaine 5-6 (4 octobre - 17 octobre)
+
+### Objectifs de la période
+- Après l'analyse du module /transactions, continuer l'analyse sur le reste du code src/finance_app/modules.
+- Déterminer les points faibles, erreurs, code smells, qui se répètent dans plusieurs modules.
+
+### Travail réalisé
+
+!!! abstract "Avancement"
+    - [x] Analyse manuelle de src/finance_app/modules complété
+    - [x] Plusieurs problèmes communs on été repéré, tels que le fait que certains fichiers construisent des urls alors qu'il y a déjà un fichier urls.py fait pour ça.
+
+
+### Décisions et ajustements
+
+!!! info "Décisions"
+    - Suite à cette analyse, la première décision prise avec le superviseur est de faire des GitHub Issues sur les différents problèmes trouvés. Les GitHub issues doivent être sous forme de prompt pour l'agent (plusieurs étapes claires pour régler le problème). 
+    - Ces GitHub issues vont nous permettre de voir comment l'agent règle les différents problèmes et, si possible, déterminer le type de prompt qui marchent mieux pour ce genre de problèmes.
+    - Approfondir l'analyse de l'architecture de /modules en analysant les dépendances, packages, et développer un diagramme de call graph pour analyser les appels de fonctions.
