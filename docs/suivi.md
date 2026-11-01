@@ -95,3 +95,29 @@ title: Suivi du projet
     - Suite à cette analyse, la première décision prise avec le superviseur est de faire des GitHub Issues sur les différents problèmes trouvés. Les GitHub issues doivent être sous forme de prompt pour l'agent (plusieurs étapes claires pour régler le problème). 
     - Ces GitHub issues vont nous permettre de voir comment l'agent règle les différents problèmes et, si possible, déterminer le type de prompt qui marchent mieux pour ce genre de problèmes.
     - Approfondir l'analyse de l'architecture de /modules en analysant les dépendances, packages, et développer un diagramme de call graph pour analyser les appels de fonctions.
+
+
+
+## Semaine 6-7 (18 octobre - 31 octobre)
+
+### Objectifs de la période
+- Créer des Github issues sur les différents problèmes trouvés sous forme de prompt.
+- Approfondir l'analyse de l'architecture de /modules en utilisant l'outil Pyan3 pour faire une analyse statique des dépendences et des appels de fonctions.
+
+### Travail réalisé
+
+!!! abstract "Avancement"
+    - [x] Création de 3 GitHub issues parents avec plusieurs sub-issues sur chacun des 3 Issues.
+        - Le premier Github issue est sur le problème de traductibilité des messages (string) du côté utlisateur. Plusieurs fonctions retournent un string à l'utilisateur directement, alors qu'il devrait utiliser une fonction gettext() pour garantir la traductibilité en français ou en anglais.
+        - Le deuxième est sur le problème de constructions d'urls. Il y a plusieurs modules qui construisent des urls dans des fichiers comme service.py alors que le module lui-même contient un fichier urls.py qui construit déjà ces urls.
+        - Le troisième est sur le problème de certaines fonctions dans repository.py qui ne font qu'une lecture simple de la base de données alors que le module contient déjà queries.py qui, selon la documentation, s'occupe du côté lecture de la base de données.
+        - En prenant ces 3 Issues comme parents, les sub-issues correspondent aux cas spécifiques trouvés dans chaque module. 
+    - [x] Utilisation de Pyan3 pour construire des call graphs et des graphes de dépendences pour chaque module.
+        - Les calls graphs ont permis de trouver des grosses chaînes d'appels de fonctions (jusqu'à 22 appels) et d'autres chaînes ont révélés des appels de fonctions qui ne servent que d'un wrapper inutile.
+        - Les graphes de dépendences ont permis de confirmer que les dépendences entre les différents fichiers dans chaque module respectent la documentation (Par exemple, que service.py ne dépend pas de controller.py).
+
+### Décisions et ajustements
+
+!!! info "Décisions"
+    - Les graphes de dépendences et d'appels de fonctions construit avec pyan3 ne permettent pas de visualiser les connexions entre les difféents modules. En plus, tenter de construire un graphe sur le dossier /modules au complet pour voir ces connexions entre modules est soit impossible car le fichier .dot est beaucoup trop grand pour pouvoir render un graphe, ou trop complexe pour analyser quoi que ce soit.  
+    - Ainsi, la prochaine étape sera de déterminer un moyen de construire un graphe avec seulement 2 ou 3 modules maximum à la fois.
