@@ -164,6 +164,13 @@ Cette ressource est utilisée pour structurer l'analyse de sécurité de FinScop
 
 #### Outils d'analyse
 
+Pyan3 et GraphViz
+
+> https://github.com/Technologicat/pyan
+> https://graphviz.org/
+
+GraphViz est utilisé conjointement avec Pyan3 pour générer des diagrammes à partir des fichiers .dot, permettant de visualiser plus facilement la structure et les dépendances du projet.
+
 Code Quality Analyser (PyExamine) 
 
 > https://github.com/KarthikShivasankar/python_smells_detector

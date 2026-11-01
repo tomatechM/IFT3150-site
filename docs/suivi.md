@@ -102,7 +102,7 @@ title: Suivi du projet
 
 ### Objectifs de la période
 - Créer des Github issues sur les différents problèmes trouvés sous forme de prompt.
-- Approfondir l'analyse de l'architecture de /modules en utilisant l'outil Pyan3 pour faire une analyse statique des dépendences et des appels de fonctions.
+- Approfondir l'analyse de l'architecture de /modules en utilisant l'outil Pyan3 et GraphViz pour faire une analyse statique des dépendences et des appels de fonctions.
 
 ### Travail réalisé
 
