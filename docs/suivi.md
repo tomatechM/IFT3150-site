@@ -13,6 +13,12 @@ title: Suivi du projet
 # Suivi de projet
 
 ---
+## Lien des mises en commun : 
+
+### [Mise en commun 1](https://udemontreal-my.sharepoint.com/:p:/g/personal/mohamed_mehdi_atmani_umontreal_ca/IQAEOBc2Z_5NSrTx8ha7Oi7BAY53TATuqxRmIAv88crx_ps?e=V0P4dc)
+
+### [Mise en commun 2](https://udemontreal-my.sharepoint.com/:p:/g/personal/mohamed_mehdi_atmani_umontreal_ca/IQC_bgouBvH7S4iYetyZEY4tAW-655CvScMZRBnLeAcwM0Q?e=fygRPZ)
+
 
 ## Semaine 1-2 (7-19 septembre)
 
@@ -48,6 +54,8 @@ title: Suivi du projet
         - Résolu après installé les dépendances dans `requirements-dev.txt` du côté développeur.
 
 ## Semaine 3-4 (20 septembre - 3 octobre)
+
+### [Mise en commun 1](https://udemontreal-my.sharepoint.com/:p:/g/personal/mohamed_mehdi_atmani_umontreal_ca/IQAEOBc2Z_5NSrTx8ha7Oi7BAY53TATuqxRmIAv88crx_ps?e=V0P4dc)
 
 ### Objectifs de la période
 - Éxécuter les tests implémentés et étudier la couverture des tests
@@ -121,3 +129,31 @@ title: Suivi du projet
 !!! info "Décisions"
     - Les graphes de dépendences et d'appels de fonctions construit avec pyan3 ne permettent pas de visualiser les connexions entre les difféents modules. En plus, tenter de construire un graphe sur le dossier /modules au complet pour voir ces connexions entre modules est soit impossible car le fichier .dot est beaucoup trop grand pour pouvoir render un graphe, ou trop complexe pour analyser quoi que ce soit.  
     - Ainsi, la prochaine étape sera de déterminer un moyen de construire un graphe avec seulement 2 ou 3 modules maximum à la fois.
+
+## Semaine 8-9 (1 novembre - 14 novembre)
+
+### [Mise en commun 2](https://udemontreal-my.sharepoint.com/:p:/g/personal/mohamed_mehdi_atmani_umontreal_ca/IQC_bgouBvH7S4iYetyZEY4tAW-655CvScMZRBnLeAcwM0Q?e=fygRPZ)
+
+### Objectifs de la période
+- Créer des graphes de dépendences plus appropriés pour étudier les liens inter-modules.
+- Utiliser SonarQube pour compléter l'analyse du code.
+- Déterminer un plan pour l'étude des tests
+
+### Travail réalisé
+
+!!! abstract "Avancement"
+    - [x] Création de graphes de dépendences pour seulement 2 modules à la fois.
+        - le graphe de dépendences entre le module /transactions et /categories indique que repository dépend du service de categories, ce qui est un problème.
+        - Ce même problème a été repéré dans plusieurs autres modules qui ont un lien avec categories.
+        - Plusieurs modules comme /dashboard et /reports ont des fonctions dans queries.py qui appelent des fonctions de repository.py de /merchants.
+    - [] Utilisation de SonarQube pour compléter l'analyse du code.
+        - Les issues relevés dans sonarqube ne sont pas vraiment intéréssants. En d'autres termes, les rules utilisés par sonarQube par défault dans son analyse ne sont pas adapté pour ce projet.
+    - [x] Début de l'étude des tests
+        - Passer manuellement sur les différents tests et déterminer lesquels sont inutiles.
+        - Utiliser les call graphs et l'analyse faite dans les semaines précédentes pour déterminer que la couverture des tests est correct et qu'il y a des tests pour les fonctions plus importantes. Plus précisémment, trouver les fonctions avec le plus de liens dans les call graphs (des fonctions qui appelent beaucoup d'autres fonctions et des fonctions qui sont appelés beaucoup) pour s'assurer qu'ils sont bien testés. 
+
+### Décisions et ajustements
+
+!!! info "Décisions"
+    - Activer et désactiver les règles nécéssaires dans SonarQube pour obtenir une analyse plus adéquate pour notre projet.
+    - Après discussion avec le superviseur Eugene, tester si l'application fonctionne lorsque la base de données est en remote et non pas en local.
