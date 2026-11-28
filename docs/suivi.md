@@ -148,7 +148,7 @@ title: Suivi du projet
         - Plusieurs modules comme /dashboard et /reports ont des fonctions dans queries.py qui appelent des fonctions de repository.py de /merchants.
     - [] Utilisation de SonarQube pour compléter l'analyse du code.
         - Les issues relevés dans sonarqube ne sont pas vraiment intéréssants. En d'autres termes, les rules utilisés par sonarQube par défault dans son analyse ne sont pas adapté pour ce projet.
-    - [x] Début de l'étude des tests
+    - [] Début de l'étude des tests
         - Passer manuellement sur les différents tests et déterminer lesquels sont inutiles.
         - Utiliser les call graphs et l'analyse faite dans les semaines précédentes pour déterminer que la couverture des tests est correct et qu'il y a des tests pour les fonctions plus importantes. Plus précisémment, trouver les fonctions avec le plus de liens dans les call graphs (des fonctions qui appelent beaucoup d'autres fonctions et des fonctions qui sont appelés beaucoup) pour s'assurer qu'ils sont bien testés. 
 
@@ -157,3 +157,33 @@ title: Suivi du projet
 !!! info "Décisions"
     - Activer et désactiver les règles nécéssaires dans SonarQube pour obtenir une analyse plus adéquate pour notre projet.
     - Après discussion avec le superviseur Eugene, tester si l'application fonctionne lorsque la base de données est en remote et non pas en local.
+
+
+## Semaine 10-11 (15 novembre - 28 novembre)
+
+### [Mise en commun 3](https://udemontreal-my.sharepoint.com/:p:/g/personal/mohamed_mehdi_atmani_umontreal_ca/IQArtB1h9lHVRoomdeZpRFHMAfTww5N10RtOQmy0RJ5fEMM?e=1muhLv)
+
+### Objectifs de la période
+- Trouver des règles appropriés pour recevoir une analyse plus intéressante de SonarQube
+- Résoudre les GitHub Issues trouvés et transformés sous formes de prompts avec la méthode agentique
+- Analyser les tests
+
+### Travail réalisé
+
+!!! abstract "Avancement"
+    - [x] SonarQube
+        - Même en jouant avec les règles disponibles dans SonarQube, les résultats ne permettent pas de trouver de nouveaux problèmes que l'analyse manuelle aurait manquée.
+        - Cependant, SonarQube a permis de trouver qu'il y a une quantité surprenante de blocs de lignes de codes dupliqués dans le code. Plus précisemment, SonarQube en a trouvé 410 lignes de code dupliqués juste pour le dossier /modules.
+    - [x] GitHub Issues
+        - Après avoir fait une analyse manuelle du code modifié, on remarque que l'agent arrive a résoudre facilement les 3 issues qui ont été trouvés dans la semaine 6-7 tout en respectant les critères et contraintes des prompts.
+        - Cela voudrait dire que les prompts étaient assez claires et détaillés.
+        - Cela voudrait aussi dire que les problèmes résolus étaient trop simple pour l'agent.
+        - Ainsi, une prochaine étape serait de tenter de résoudre un problème plus complexe, comme l'ajout de meilleurs commentaires, avec la méthode agentique pour trouver les limites de cette méthode.
+    - [x] Début de l'étude des tests
+        - Sachant que les étudiants en charge du répo ont consacrés beaucoup de temps sur l'amélioration des tests, rien d'alarmant n'a été trouvé dans les tests unitaires et d'intégration étudiés pour l'instant.
+
+### Décisions et ajustements
+
+!!! info "Décisions"
+    - Tenter de résoudre un problème complexe avec la méthode agentique pour déterminer les limites en ce qui concerne la maintenabilité du code.
+    - Terminer l'analyse des tests.
