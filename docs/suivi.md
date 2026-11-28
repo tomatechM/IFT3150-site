@@ -19,6 +19,9 @@ title: Suivi du projet
 
 ### [Mise en commun 2](https://udemontreal-my.sharepoint.com/:p:/g/personal/mohamed_mehdi_atmani_umontreal_ca/IQC_bgouBvH7S4iYetyZEY4tAW-655CvScMZRBnLeAcwM0Q?e=fygRPZ)
 
+### [Mise en commun 3](https://udemontreal-my.sharepoint.com/:p:/g/personal/mohamed_mehdi_atmani_umontreal_ca/IQArtB1h9lHVRoomdeZpRFHMAfTww5N10RtOQmy0RJ5fEMM?e=1muhLv)
+
+
 
 ## Semaine 1-2 (7-19 septembre)
 
