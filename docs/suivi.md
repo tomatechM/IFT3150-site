@@ -21,6 +21,8 @@ title: Suivi du projet
 
 ### [Mise en commun 3](https://udemontreal-my.sharepoint.com/:p:/g/personal/mohamed_mehdi_atmani_umontreal_ca/IQArtB1h9lHVRoomdeZpRFHMAfTww5N10RtOQmy0RJ5fEMM?e=1muhLv)
 
+### [Présentation finale](https://udemontreal-my.sharepoint.com/:p:/g/personal/mohamed_mehdi_atmani_umontreal_ca/cQqwBu8VI-j0QZgEB_0SB5_WEgUD8hxiMM42_ke1qNq8rXAKkg)
+
 
 
 ## Semaine 1-2 (7-19 septembre)
@@ -190,3 +192,26 @@ title: Suivi du projet
 !!! info "Décisions"
     - Tenter de résoudre un problème complexe avec la méthode agentique pour déterminer les limites en ce qui concerne la maintenabilité du code.
     - Terminer l'analyse des tests.
+
+## Semaine 12-13 (29 novembre - 17 décembre) Dernière semaine
+
+### [Présentation finale](https://udemontreal-my.sharepoint.com/:p:/g/personal/mohamed_mehdi_atmani_umontreal_ca/cQqwBu8VI-j0QZgEB_0SB5_WEgUD8hxiMM42_ke1qNq8rXAKkg)
+
+### Objectifs de la période
+- Compléter l'analyse des tests
+- Résoudre un problème plus complexe avec la méthode agentique
+
+### Travail réalisé
+
+!!! abstract "Avancement"
+    - [x] Analyse des tests unitaires et d'intégration
+        - Identification de 2 problèmes récurrents dans les tests unitaires et d'intégration
+        - Le premier problème est sur l'utilisation inutile de la fonction intégrée de python join()
+        - Le deuxième problème est sur le placement de certains fonctions de tests dans le dossier d'intégration alors qu'ils devraient être dans le dossier de tests unitaires.
+    - [x] Tests de mutation
+        - Identification d'un problème d'encodage qui empêche d'éxécuter les tests de mutations
+        - Lors de l'éxécution des tests, le score de mutation n'est pas de 100% pour certains profils, ce qui est normal vu qu'il y a eu plusieurs commits depuis la dernière éxécution de tests de mutation en septembre
+    - [] Problème complexe
+        - Le problème choisi est celui de la grosse chaîne d'appels de fonction (22 appels successifs)
+        - Il reste à créer un Github Issue sur ce problème et envoyer le prompt à l'agent pour voir comment il résout un problème aussi complexe
+
